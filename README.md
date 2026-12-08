@@ -177,6 +177,10 @@ let decryptData = sm4.decrypt(encryptData, key, {padding: 'none', output: 'array
 let decryptData = sm4.decrypt(encryptData, key, {mode: 'cbc', iv: 'fedcba98765432100123456789abcdef'}) // 解密，cbc 模式
 ```
 
+## 相关实现
+
+* [Java 版](https://github.com/yirenyiqi/sm-crypto)：适用于 JDK 8 及以上版本的 SM2、SM3 和 SM4 实现。
+
 ## 协议
 
 MIT
